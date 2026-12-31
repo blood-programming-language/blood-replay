@@ -1,0 +1,12 @@
+# blood-replay
+
+> Verify and compare recorded local agent traces. Independent community local candidate, not released.
+
+## Reference
+- [README](README.md)
+- [Implementation](replay.py)
+- [Agent skill](skills/blood-replay/SKILL.md)
+- [Security](SECURITY.md)
+
+## Scope
+No tool execution during replay; external trusted hash required; not authenticated signatures.
