@@ -1,0 +1,14 @@
+namespace blood_replay_contract
+
+/// Pure replay sequence contract; Python compares full traces.
+pub fn next_sequence_matches(previous: u64, actual: u64) -> bool {
+    previous < std.u64.MAX && actual == previous + 1
+}
+
+pub fn main() -> u8 {
+    if next_sequence_matches(0, 1) && !next_sequence_matches(0, 2) && !next_sequence_matches(std.u64.MAX, 0) { 0 } else { 1 }
+}
+
+test "example contract" {
+    assert next_sequence_matches(0, 1) && !next_sequence_matches(0, 2) && !next_sequence_matches(std.u64.MAX, 0)
+}
