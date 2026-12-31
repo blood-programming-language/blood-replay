@@ -1,10 +1,11 @@
 # blood-replay
 
-> Verify and compare recorded local agent traces. Independent community local candidate, not released.
+> Verify and compare recorded local agent traces. Independent experimental community project.
 
 ## Reference
 - [README](README.md)
 - [Implementation](replay.py)
+- [Manifest](package.blood)
 - [Agent skill](skills/blood-replay/SKILL.md)
 - [Security](SECURITY.md)
 
